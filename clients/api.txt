@@ -1,0 +1,41 @@
+1 C'est quoi une API ?
+    # API : Application Programming Interface
+    
+    # Une API est un ensemble de règles et de protocoles qui permet à différentes applications de communiquer entre elles.
+    
+2 C'est quoi une API REST ?
+    # API REST : Representational State Transfer    
+    # REST est un style architectural qui utilise les verbes HTTP (GET, POST, PUT, DELETE) pour manipuler des ressources.    
+    # Les ressources sont identifiées par des URI et les opérations sont effectuées via des méthodes HTTP.
+    
+3 C'est quoi une point de terminaison ?
+    # Un point de terminaison est une URL spécifique d'une API qui permet d'accéder à une ressource ou d'effectuer une action.
+    
+4 C'est quoi le format json ?
+    # JSON (JavaScript Object Notation) est un format léger d'échange de données.
+    # Il est facile à lire et à écrire pour les humains et facile à analyser et à générer pour les machines.
+
+5 C'est quoi la validation d'une api ?
+    # La validation d'une API consiste à vérifier que les données envoyées par le client respectent les contraintes définies.
+
+6 C'est quoi le status d'une api ?
+    # Le status d'une API indique l'état de la réponse HTTP, comme 200 (succès), 404 (non trouvé), 500 (erreur serveur), etc.
+
+7 C'est quoi la sérialisation ?
+    # La sérialisation consiste à convertir un objet Python en format JSON pour la transmission via l'API.
+
+8 C'est quoi la désérialisation ?
+    # La désérialisation consiste à convertir les données JSON reçues en objets Python utilisables dans le code.
+9 C'est quoi une api web ?
+    # Une API web est une interface programmable qui permet aux applications de communiquer et d'échanger des données via le web.
+
+10 Comment développer les apis ?
+    # Pour développer des APIs, on utilise des frameworks comme Django REST Framework, Flask, Express, etc.
+    # On définit les modèles, les sérialiseurs, les vues et les routes pour créer les endpoints.
+    # On gère les requêtes HTTP, les réponses et les erreurs pour assurer une bonne expérience utilisateur.
+    # On teste les APIs avec des outils comme Postman ou curl pour s'assurer qu'elles fonctionnent correctement.
+    # On documente les APIs avec Swagger ou Postman pour faciliter leur utilisation par les développeurs.
+    # On déploie les APIs sur des serveurs pour les rendre accessibles au public.
+    # On surveille les performances et les logs pour maintenir la qualité du service.
+    # On gère la sécurité des APIs avec des mécanismes d'authentification et d'autorisation.
+    # On met en place des mesures de protection contre les attaques comme le rate limiting et le CORS.
